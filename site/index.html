@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gabriel Lima — Desenvolvedor Front-end</title>
+    <meta name="description" content="Portfólio de Gabriel Lima, desenvolvedor front-end júnior: React, TypeScript, Three.js e interfaces interativas." />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="hero" id="topo">
+      <canvas id="cena" aria-hidden="true"></canvas>
+      <div class="hero__texto">
+        <p class="hero__kicker">Olá, eu sou o</p>
+        <h1>Gabriel Lima</h1>
+        <p class="hero__cargo">Desenvolvedor <strong>Front-end</strong> Júnior</p>
+        <p class="hero__resumo">
+          Crio interfaces em <strong>React</strong> e <strong>TypeScript</strong>, de mapas interativos a cenas 3D com
+          <strong>Three.js</strong>, e coloco tudo em produção.
+        </p>
+        <nav class="hero__acoes" aria-label="Ações principais">
+          <a class="botao botao--primario" href="#projetos">Ver projetos</a>
+          <a class="botao" href="https://www.linkedin.com/in/gabriel-lima-b075792a3" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="botao" href="https://github.com/GabrielSLima01" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <p class="hero__dica" aria-hidden="true"><span class="dica-mouse">Mova o mouse e clique no cristal</span><span class="dica-toque">Toque no cristal</span></p>
+    </header>
+
+    <main id="conteudo">
+      <section class="secao" id="projetos" aria-labelledby="t-projetos">
+        <h2 id="t-projetos">Projetos de front-end</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="card__tag">Produção · 2025–2026</span>
+            <h3>Plataforma de visitantes da FENEARTE</h3>
+            <p>Fui o principal autor do front-end (~90 commits). Mapa interativo com Leaflet sobre a planta da feira, ~500 estandes, pins por categoria, trilhas de visitação, check-in por QR Code, login SSO e troca de idioma.</p>
+            <ul class="card__stack"><li>React</li><li>TypeScript</li><li>Leaflet</li><li>i18n</li></ul>
+          </article>
+          <article class="card">
+            <span class="card__tag">Este site</span>
+            <h3>Portfólio 3D</h3>
+            <p>Cena em Three.js com entrada encenada, molas físicas no movimento, squash &amp; stretch no clique e pausa automática fora da tela. Respeita <code>prefers-reduced-motion</code>.</p>
+            <ul class="card__stack"><li>Three.js</li><li>TypeScript</li><li>Vite</li><li>WebGL</li></ul>
+          </article>
+          <article class="card">
+            <span class="card__tag">IA · 2026</span>
+            <h3>Transformação de imagens com IA</h3>
+            <p>Interface de upload em React conectada a uma API FastAPI que roda um modelo LoRA treinado por mim sobre o InstructPix2Pix.</p>
+            <ul class="card__stack"><li>React</li><li>FastAPI</li><li>PyTorch</li></ul>
+          </article>
+          <article class="card">
+            <span class="card__tag">Equipe · Scrum Master</span>
+            <h3>NeoClinic</h3>
+            <p>Sistema de gestão clínica com painéis por perfil e calendário de consultas. Revisei e integrei os pull requests de front-end e back-end do time.</p>
+            <ul class="card__stack"><li>React</li><li>Vite</li><li>Node.js</li></ul>
+            <a class="card__link" href="https://github.com/NeoClinic-UPE-TAES1/NeoClynic" target="_blank" rel="noopener">Ver repositório →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao" id="stack" aria-labelledby="t-stack">
+        <h2 id="t-stack">Stack</h2>
+        <ul class="stack">
+          <li>React</li><li>TypeScript</li><li>JavaScript</li><li>Three.js</li><li>Vite</li><li>Tailwind CSS</li>
+          <li>shadcn/ui</li><li>Chakra UI</li><li>Leaflet</li><li>HTML</li><li>CSS</li><li>Figma</li>
+          <li>Playwright</li><li>Node.js</li><li>Git</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+
+      <section class="secao contato" id="contato" aria-labelledby="t-contato">
+        <h2 id="t-contato">Vamos conversar?</h2>
+        <p>Procuro minha primeira vaga júnior em front-end, em Recife, Caruaru ou remoto.</p>
+        <a class="botao botao--primario" href="mailto:gabrielserrah12@gmail.com">gabrielserrah12@gmail.com</a>
+      </section>
+    </main>
+
+    <footer class="rodape">Feito com Three.js e TypeScript · Gabriel Lima</footer>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
