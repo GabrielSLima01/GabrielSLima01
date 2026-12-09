@@ -1,8 +1,10 @@
 import * as THREE from "three";
 import { Spring } from "./spring";
 
-const AZUL = 0x7c9cff;
-const ROXO = 0xb47cff;
+// Cores da vaga ativa (definidas em src/vagas.ts e aplicadas no <html> pelo build)
+const estilo = getComputedStyle(document.documentElement);
+const AZUL = new THREE.Color(estilo.getPropertyValue("--destaque").trim() || "#7c9cff");
+const ROXO = new THREE.Color(estilo.getPropertyValue("--destaque-2").trim() || "#b47cff");
 
 /**
  * Cena do hero: um cristal (icosaedro) com órbitas de "satélites" e um campo de estrelas.
@@ -38,8 +40,8 @@ export function iniciarCena(canvas: HTMLCanvasElement, reduzirMovimento: boolean
   const corpo = new THREE.Mesh(
     geo,
     new THREE.MeshStandardMaterial({
-      color: 0x3d4fb0,
-      emissive: 0x2a2380,
+      color: AZUL.clone().multiplyScalar(0.5),
+      emissive: ROXO.clone().multiplyScalar(0.3),
       emissiveIntensity: 0.9,
       metalness: 0.45,
       roughness: 0.2,
@@ -48,12 +50,12 @@ export function iniciarCena(canvas: HTMLCanvasElement, reduzirMovimento: boolean
   );
   const arestas = new THREE.LineSegments(
     new THREE.EdgesGeometry(geo),
-    new THREE.LineBasicMaterial({ color: 0xd2b4ff, transparent: true, opacity: 0.9 }),
+    new THREE.LineBasicMaterial({ color: ROXO.clone().lerp(new THREE.Color(0xffffff), 0.45), transparent: true, opacity: 0.9 }),
   );
   // Núcleo que gira ao contrário: ação secundária (princípio 8)
   const nucleo = new THREE.Mesh(
     new THREE.IcosahedronGeometry(0.55, 1),
-    new THREE.MeshBasicMaterial({ color: 0xa9bcff, wireframe: true, transparent: true, opacity: 0.6 }),
+    new THREE.MeshBasicMaterial({ color: AZUL.clone().lerp(new THREE.Color(0xffffff), 0.35), wireframe: true, transparent: true, opacity: 0.6 }),
   );
   cristal.add(corpo, arestas, nucleo);
 
@@ -87,7 +89,7 @@ export function iniciarCena(canvas: HTMLCanvasElement, reduzirMovimento: boolean
   geoEstrelas.setAttribute("position", new THREE.BufferAttribute(pos, 3));
   const estrelas = new THREE.Points(
     geoEstrelas,
-    new THREE.PointsMaterial({ color: 0xaab8ff, size: 0.035, transparent: true, opacity: 0.7 }),
+    new THREE.PointsMaterial({ color: AZUL.clone().lerp(new THREE.Color(0xffffff), 0.5), size: 0.035, transparent: true, opacity: 0.7 }),
   );
   scene.add(estrelas);
 

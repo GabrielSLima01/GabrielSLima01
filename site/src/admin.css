@@ -1,0 +1,58 @@
+:root {
+  --fundo: #0b1020;
+  --superficie: #131a30;
+  --texto: #e7ecf7;
+  --suave: #9aa6c4;
+  --destaque: #7c9cff;
+  --erro: #ff6b7a;
+  --ok: #4fd1a5;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; line-height: 1.5; }
+.painel { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.painel__topo { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+h1 { font-size: 1.5rem; margin: 0 0 1.5rem; }
+
+.caixa { display: grid; gap: 0.75rem; max-width: 22rem; padding: 1.5rem; border-radius: 14px; background: var(--superficie); }
+label { font-weight: 600; }
+input {
+  min-height: 44px; padding: 0 0.9rem; border-radius: 10px; font-size: 1rem;
+  border: 1px solid rgb(255 255 255 / 0.15); background: var(--fundo); color: var(--texto);
+}
+input:focus-visible, .botao:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+
+.botao {
+  min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 0; cursor: pointer;
+  font: inherit; font-weight: 600; color: #0b1020; background: var(--destaque);
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), opacity 150ms;
+}
+.botao:active { transform: scale(0.96); }
+.botao:disabled { opacity: 0.5; cursor: progress; }
+.botao--fantasma { background: transparent; color: var(--texto); border: 1px solid rgb(255 255 255 / 0.2); }
+
+.erro { color: var(--erro); margin: 0; min-height: 1.5em; }
+.no-ar { font-size: 1.1rem; margin: 0 0 0.25rem; }
+.ajuda { color: var(--suave); margin: 0 0 1.25rem; }
+
+.lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.9rem; }
+.vaga {
+  display: grid; gap: 0.5rem; padding: 1rem; border-radius: 14px; background: var(--superficie);
+  border: 2px solid transparent;
+}
+.vaga--ativa { border-color: var(--ok); }
+.vaga__cores { display: flex; gap: 0.3rem; }
+.vaga__cores span { width: 1.1rem; height: 1.1rem; border-radius: 50%; }
+.vaga h2 { margin: 0; font-size: 1.05rem; }
+.vaga p { margin: 0; color: var(--suave); font-size: 0.9rem; }
+.vaga code { font-size: 0.8rem; color: var(--suave); }
+.vaga__selo { color: var(--ok); font-weight: 700; font-size: 0.85rem; }
+
+.status { margin-top: 1.25rem; min-height: 1.5em; }
+.status--ok { color: var(--ok); }
+.status--erro { color: var(--erro); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

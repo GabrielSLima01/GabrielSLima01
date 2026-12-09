@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Painel · Portfólio</title>
+    <link rel="stylesheet" href="../src/admin.css" />
+  </head>
+  <body>
+    <main class="painel">
+      <header class="painel__topo">
+        <h1>Painel do portfólio</h1>
+        <button id="sair" class="botao botao--fantasma" hidden>Sair</button>
+      </header>
+
+      <!-- 1. Login -->
+      <form id="login" class="caixa" autocomplete="off">
+        <label for="senha">Senha</label>
+        <input id="senha" name="senha" type="password" required autocomplete="current-password" />
+        <button class="botao botao--primario" type="submit">Entrar</button>
+        <p id="erro-login" class="erro" role="alert"></p>
+      </form>
+
+      <!-- 2. Escolha da vaga -->
+      <section id="vagas" hidden>
+        <p class="no-ar">No ar agora: <strong id="ativa">—</strong></p>
+        <p class="ajuda">Escolha qual versão do site aparece na Vercel. Cada uma é uma branch do repositório, com o conteúdo do currículo daquela vaga.</p>
+        <div id="lista" class="lista"></div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script type="module" src="../src/admin.ts"></script>
+  </body>
+</html>

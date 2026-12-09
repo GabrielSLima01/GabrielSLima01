@@ -32,7 +32,7 @@ code { font-size: 0.9em; color: var(--destaque-2); }
 .hero {
   position: relative; min-height: 100svh; display: grid; align-items: center;
   padding: 2rem clamp(1.5rem, 6vw, 6rem); overflow: hidden;
-  background: radial-gradient(ellipse at 70% 40%, #1b2550 0%, var(--fundo) 60%);
+  background: radial-gradient(ellipse at 70% 40%, color-mix(in srgb, var(--destaque) 18%, var(--fundo)) 0%, var(--fundo) 60%);
 }
 #cena { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .hero__texto { position: relative; max-width: 34rem; pointer-events: none; }
@@ -90,7 +90,8 @@ code { font-size: 0.9em; color: var(--destaque-2); }
 .card__stack, .stack { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0; padding: 0; }
 .card__stack li, .stack li {
   font-size: 0.8rem; padding: 0.2rem 0.65rem; border-radius: 999px;
-  background: rgb(124 156 255 / 0.12); color: #c9d4ff;
+  background: color-mix(in srgb, var(--destaque) 14%, transparent);
+  color: color-mix(in srgb, var(--destaque) 45%, white);
 }
 .stack li { font-size: 0.95rem; padding: 0.4rem 0.9rem; }
 .card__link { display: inline-block; margin-top: 1rem; min-height: 44px; line-height: 44px; font-weight: 600; text-decoration: none; }
