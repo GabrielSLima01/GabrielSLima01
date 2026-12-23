@@ -8,7 +8,7 @@ Estudante de Sistemas de Informação com experiência prática em infraestrutur
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=0A66C2&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack;Infraestrutura+e+Redes;Prototipagem+R%C3%A1pida+e+IA;Scrum+Master+%7C+Estudante+de+SI)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-lima-b075792a3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielslima01/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielserrah12@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-GabrielSLima01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielSLima01)
 ![Visitas](https://komarev.com/ghpvc/?username=GabrielSLima01&style=for-the-badge&color=0A66C2&label=VISITAS)
@@ -71,6 +71,6 @@ Veja meus projetos, experimentos e contribuições em [github.com/GabrielSLima01
 
 ## Contato
 
-- **LinkedIn:** [linkedin.com/in/gabriel-lima-b075792a3](https://www.linkedin.com/in/gabriel-lima-b075792a3)
+- **LinkedIn:** [linkedin.com/in/gabrielslima01](https://www.linkedin.com/in/gabrielslima01)
 - **E-mail:** [gabrielserrah12@gmail.com](mailto:gabrielserrah12@gmail.com)
 - **Telefone:** 81 99883-3133

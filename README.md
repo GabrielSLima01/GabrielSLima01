@@ -7,7 +7,7 @@ Sistemas de Informação — Universidade de Pernambuco (conclusão em 2027)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=0A66C2&center=true&vCenter=true&width=700&lines=Do+c%C3%B3digo+ao+deploy;React+%2B+Node.js+%2B+PostgreSQL;Docker+%C2%B7+Nginx+%C2%B7+Ubuntu+%C2%B7+Proxmox;Automa%C3%A7%C3%A3o+com+IA)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-lima-b075792a3)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielslima01)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielserrah12@gmail.com)
 
 </div>
